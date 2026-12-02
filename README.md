@@ -1,4 +1,4 @@
-# DevOps Skriptlər
+#Sirketin DevOps aletleri
 
 **Müəllif:** Efsane Qarayeva
 
