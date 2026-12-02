@@ -1,4 +1,5 @@
 #Sirketin DevOps aletleri
+# Server yoxlama skriptleri
 
 **Müəllif:** Efsane Qarayeva
 
