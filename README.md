@@ -14,3 +14,10 @@ Bu repository DevOps dərsləri çərçivəsində hazırlanmış Bash skriptlər
 - yedek.sh
 - yoxla.sh
 - vaxt.sh - Serverin isleme muddetini gosterir.
+
+##Istifade
+Repo-nu klonlamaq ucun:
+git clone https://github.com/efsane-q/devops/skriptler
+Skrioti ise salmaq ucun:
+chmod +x vaxt.sh
+./vaxt.sh
