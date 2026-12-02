@@ -12,3 +12,4 @@ Bu repository DevOps dərsləri çərçivəsində hazırlanmış Bash skriptlər
 - serverler.sh
 - yedek.sh
 - yoxla.sh
+- vaxt.sh - Serverin isleme muddetini gosterir.
