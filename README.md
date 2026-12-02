@@ -21,3 +21,8 @@ git clone https://github.com/efsane-q/devops/skriptler
 Skrioti ise salmaq ucun:
 chmod +x vaxt.sh
 ./vaxt.sh
+
+
+##Collaborator
+
+bu deyisiklik repository emekdasi terefinden elave edilmisdir.
